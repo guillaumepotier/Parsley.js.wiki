@@ -9,9 +9,9 @@ Similarly, in `jQuery` mode, Ajax options refer to jQuery options, while in `nat
 ## Implementation
 1. Create a `DOMInterface` class to be used to access the DOM & Ajax.
 2. Go through all current uses of `jQuery` and either:
-2.1. replace with ES6 calls (e.g. `$.fn.each` => loop)
-2.2. replace with CSS (e.g. `fadeIn` => CSS animations, see #777)
-2.3. else move them to `DOMInterface`. This includes the way that promises are used to convert validator results and how they are combined
+* replace with ES6 calls (e.g. `$.fn.each` => loop)
+* replace with CSS (e.g. `fadeIn` => CSS animations, see #777)
+* else move them to `DOMInterface`. This includes the way that promises are used to convert validator results and how they are combined
 3. Implement `DOMInterface` for `native` mode.
 4. Make the full test suite run twice, once with `jQuery`, once with `native`
 5. Update documentation
