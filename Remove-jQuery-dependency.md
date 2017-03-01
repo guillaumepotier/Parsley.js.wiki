@@ -7,7 +7,7 @@ In `jQuery` mode, all `$something` continue referring to jQuery sets, and select
 Similarly, in `jQuery` mode, Ajax options refer to jQuery options, while in `native` mode, they refer to [fetch](https://developer.mozilla.org/en/docs/Web/API/Fetch_API) options.
 
 ## Implementation
-1) Create a `DOMInterface` class to be used to access the DOM & Ajax.
-2) Locate all current uses of `jQuery` and either replace them with ES6 calls (e.g. loops) or CSS (animations, see #777) or else move them to `DOMInterface`. 
-3) Implement `DOMInterface` for `native` mode.
-4) Update documentation
+1. Create a `DOMInterface` class to be used to access the DOM & Ajax.
+2. Locate all current uses of `jQuery` and either replace them with ES6 calls (e.g. loops) or CSS (animations, see #777) or else move them to `DOMInterface`. 
+3. Implement `DOMInterface` for `native` mode.
+4. Update documentation
